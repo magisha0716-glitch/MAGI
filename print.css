@@ -1,0 +1,24 @@
+@media print {
+
+    body {
+        background: white;
+        margin: 0;
+        padding: 0;
+    }
+
+    .btn,
+    .button-bar,
+    .add {
+        display: none !important;
+    }
+
+    .container {
+        box-shadow: none;
+        border: none;
+    }
+
+    .a4page {
+        transform: scale(1);
+        width: 100%;
+    }
+}

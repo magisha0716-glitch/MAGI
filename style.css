@@ -1,0 +1,124 @@
+body {
+    font-family: "Times New Roman", serif;
+    background: #eaeaea;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 6px;
+    max-width: 820px;
+    margin: auto;
+    border: 1px solid #ccc;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+}
+
+/* A4 PAGE EXACT SIZE */
+.a4page {
+    width: 794px;
+    min-height: 1123px;
+    transform-origin: top left;
+    overflow: hidden;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 6px;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    margin-top: 5px;
+    font-size: 17px;
+    background: #fafafa;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.invoiceTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.invoiceTable th {
+    background: #efefef;
+}
+
+.invoiceTable th,
+.invoiceTable td {
+    border: 1px solid #bbb;
+    padding: 8px;
+}
+
+.btn {
+    background: black;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    margin: 6px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: #444;
+}
+
+.add {
+    background: #0050b3;
+}
+
+.add:hover {
+    background: #003d80;
+}
+
+.download {
+    background: #006400;
+}
+
+.download:hover {
+    background: #004700;
+}
+
+.button-bar {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.totals .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+}
+
+.totals .grand {
+    border-top: 1px solid #000;
+    padding-top: 10px;
+}
